@@ -1,6 +1,6 @@
 Lazy loading images is a crucial technique for improving the performance and user experience of web applications. One of the simplest and most effective ways to implement lazy loading for images is by using the `loading="lazy"` attribute in the `<img>` tag. This attribute, introduced in HTML, instructs the browser to delay loading images until they are about to enter the viewport.
 
-#### How Does `loading="lazy"` Work?
+#### How Does It Work?
 
 When you add the `loading="lazy"` attribute to an `<img>` tag, the browser defers the loading of that image until it is close to becoming visible to the user. This reduces the initial load time of the page and decreases the bandwidth usage, especially important for users on slower connections.
 
@@ -15,7 +15,7 @@ In this example:
 - `alt="Description of the image"` provides alternative text for accessibility and for cases when the image fails to load.
 - `loading="lazy"` instructs the browser to lazily load the image.
 
-#### Benefits of `loading="lazy"`
+#### Benefits
 
 1. **Improved Page Load Speed:** By deferring the loading of off-screen images, the initial load time of the page is significantly reduced, leading to a faster and smoother user experience.
 
