@@ -15,6 +15,9 @@ In this example:
 - `alt="Description of the image"` provides alternative text for accessibility and for cases when the image fails to load.
 - `loading="lazy"` instructs the browser to lazily load the image.
 
+#### Demo
+https://www.loom.com/share/5a39e25a28f6416588c67a6d00eb84ba?sid=d93a560f-7e0a-437e-9cba-49ae20d21099
+
 #### Benefits
 
 1. **Improved Page Load Speed:** By deferring the loading of off-screen images, the initial load time of the page is significantly reduced, leading to a faster and smoother user experience.
