@@ -53,7 +53,7 @@ As of now, the `loading="lazy"` attribute is supported by most modern browsers, 
 In this example, the images will only be loaded as the user scrolls down to view them, improving the initial loading performance of the webpage.
 
 ## Demo
-[https://www.loom.com/share/f357294948744aff8d7f879d6ce4d7b3?sid=cadf4266-4d6d-4553-b891-f224f1e8706b](https://www.loom.com/share/f357294948744aff8d7f879d6ce4d7b3?sid=cadf4266-4d6d-4553-b891-f224f1e8706b)
+[https://www.loom.com/share/f357294948744aff8d7f879d6ce4d7b3](https://www.loom.com/share/f357294948744aff8d7f879d6ce4d7b3)
 
 ## Conclusion
 
