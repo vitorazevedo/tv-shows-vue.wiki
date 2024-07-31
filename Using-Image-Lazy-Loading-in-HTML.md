@@ -16,7 +16,7 @@ In this example:
 - `loading="lazy"` instructs the browser to lazily load the image.
 
 #### Demo
-https://www.loom.com/share/5a39e25a28f6416588c67a6d00eb84ba?sid=d93a560f-7e0a-437e-9cba-49ae20d21099
+<div style="position: relative; padding-bottom: 64.86486486486486%; height: 0;"><iframe src="https://www.loom.com/embed/5a39e25a28f6416588c67a6d00eb84ba?sid=98d14a3f-5cfc-424b-ad2e-d909e6923fe8" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
 
 #### Benefits
 
