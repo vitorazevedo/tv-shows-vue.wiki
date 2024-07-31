@@ -1,4 +1,4 @@
-# Lazy Loading
+## What is it?
 
 Lazy loading images is a crucial technique for improving the performance and user experience of web applications. One of the simplest and most effective ways to implement lazy loading for images is by using the `loading="lazy"` attribute in the `<img>` tag. This attribute, introduced in HTML, instructs the browser to delay loading images until they are about to enter the viewport.
 
